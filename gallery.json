@@ -1,0 +1,102 @@
+[
+ {
+  "file": "IMG_0118.jpg",
+  "caption": "Case dashboard",
+  "group": "Setup"
+ },
+ {
+  "file": "IMG_0046.jpg",
+  "caption": "Clinician profile",
+  "group": "Setup"
+ },
+ {
+  "file": "IMG_0047.jpg",
+  "caption": "Signature captured once",
+  "group": "Setup"
+ },
+ {
+  "file": "IMG_0049.jpg",
+  "caption": "Workplace contacts and permissions",
+  "group": "Setup"
+ },
+ {
+  "file": "IMG_0052.jpg",
+  "caption": "Call out details",
+  "group": "The case"
+ },
+ {
+  "file": "IMG_0055.jpg",
+  "caption": "Patient identity",
+  "group": "The case"
+ },
+ {
+  "file": "IMG_0060.jpg",
+  "caption": "Medication entry, offline search",
+  "group": "The case"
+ },
+ {
+  "file": "IMG_0085.jpg",
+  "caption": "Allergy cross check at administration",
+  "group": "The case"
+ },
+ {
+  "file": "IMG_0071.jpg",
+  "caption": "Observation set, NEWS2 scored live",
+  "group": "The case"
+ },
+ {
+  "file": "IMG_0073.jpg",
+  "caption": "Hospital style chart trends",
+  "group": "The case"
+ },
+ {
+  "file": "IMG_0075.jpg",
+  "caption": "Exam notes",
+  "group": "The case"
+ },
+ {
+  "file": "IMG_0079.jpg",
+  "caption": "Skills and point of care",
+  "group": "The case"
+ },
+ {
+  "file": "IMG_0089.jpg",
+  "caption": "IV cannulation documented",
+  "group": "The case"
+ },
+ {
+  "file": "IMG_0094.jpg",
+  "caption": "Refusals with patient signature",
+  "group": "The case"
+ },
+ {
+  "file": "IMG_0097.jpg",
+  "caption": "Telehealth contact recorded",
+  "group": "The case"
+ },
+ {
+  "file": "IMG_0101.jpg",
+  "caption": "Scored questionnaire",
+  "group": "The case"
+ },
+ {
+  "file": "IMG_0104.jpg",
+  "caption": "Disposition and iSOBAR handover",
+  "group": "Handover and close"
+ },
+ {
+  "file": "IMG_0108.jpg",
+  "caption": "Role scoped communications",
+  "group": "Handover and close"
+ },
+ {
+  "file": "IMG_0112.jpg",
+  "caption": "Fitness for work certificate",
+  "group": "Handover and close"
+ },
+ {
+  "file": "IMG_0117.jpg",
+  "caption": "Review and close",
+  "group": "Handover and close"
+ }
+]
