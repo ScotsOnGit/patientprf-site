@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PatientPRF: privacy policy</title>
+<meta name="description" content="How PatientPRF handles data: local-first, transit not storage, no backend, no tracking. The clinician and their organisation remain the custodian of patient records.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="PatientPRF: privacy policy">
+<meta property="og:description" content="Local-first, transit not storage, no backend, no tracking. The clinician and their organisation remain the custodian of patient records.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://scotsongit.github.io/patientprf-site/assets/icon.png">
+<meta name="theme-color" content="#0E3B2C">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<style>
+:root {
+  --ink: #1b1f1d;
+  --ink-2: #5e6661;
+  --ink-3: #7c847f;
+  --paper: #f6f4ef;
+  --card: #ffffff;
+  --line: #e6e1d6;
+  --deep: #0e3b2c;
+  --green: #1f6b4f;
+  --green-press: #1a5a43;
+  --accent: #1f6b4f;
+  --gold: #c99a3f;
+  --gold-ink: #8a4608;
+  --radius: 18px;
+  --radius-sm: 8px;
+  --shadow: 0 1px 2px rgba(27,31,29,.06), 0 12px 32px -14px rgba(27,31,29,.20);
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { width: min(760px, calc(100% - 40px)); margin-inline: auto; }
+h1, h2, h3 { line-height: 1.2; letter-spacing: -.02em; margin: 0; }
+p { margin: 0; }
+a { color: var(--green); }
+
+/* header */
+header.site {
+  position: sticky; top: 0; z-index: 40;
+  background: rgba(246,244,239,.9);
+  backdrop-filter: saturate(1.2) blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.site-inner { width: min(1080px, calc(100% - 40px)); margin-inline: auto; display: flex; align-items: center; gap: 16px; min-height: 60px; }
+.brand { display: flex; align-items: center; gap: 11px; font-weight: 650; letter-spacing: -.01em; color: var(--ink); text-decoration: none; }
+.mark {
+  width: 30px; height: 30px; border-radius: 8px; flex: 0 0 auto; display: block;
+  box-shadow: 0 1px 2px rgba(27,31,29,.18), inset 0 0 0 1px rgba(255,255,255,.06);
+}
+nav.site { margin-left: auto; display: flex; gap: 4px; flex-wrap: wrap; }
+nav.site a {
+  color: var(--ink-2); text-decoration: none; font-size: 14px; font-weight: 520;
+  padding: 7px 11px; border-radius: 8px;
+}
+nav.site a:hover { background: #ece8df; color: var(--ink); }
+
+/* legal document */
+.legal { padding: 52px 0 24px; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px; font: 600 12px/1 var(--mono);
+  letter-spacing: .1em; text-transform: uppercase; color: var(--gold-ink); margin-bottom: 16px;
+}
+.eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 2px; background: var(--gold); }
+.legal h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 720; }
+.legal .updated { margin-top: 12px; font-size: 14px; color: var(--ink-2); }
+
+.legal section { margin-top: 36px; }
+.legal section h2 { font-size: 1.25rem; font-weight: 680; }
+.legal section p { margin-top: 12px; color: var(--ink-2); line-height: 1.7; }
+.legal section p + p { margin-top: 12px; }
+.legal ul { margin: 14px 0 0; padding: 0; list-style: none; display: grid; gap: 11px; }
+.legal li {
+  color: var(--ink-2); line-height: 1.6; padding-left: 20px; position: relative;
+}
+.legal li::before {
+  content: ""; position: absolute; left: 4px; top: .62em;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
+}
+.legal strong { color: var(--ink); font-weight: 640; }
+
+.lead {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px 24px; margin-top: 28px;
+}
+.lead p { margin: 0; color: var(--ink); }
+.lead p + p { margin-top: 12px; }
+.lead .principle { color: var(--green); font-weight: 650; }
+
+.disclaimer-note {
+  margin-top: 40px; padding: 20px 22px; border: 1px solid var(--line);
+  border-radius: var(--radius); background: #efece4; font-size: 15px; color: var(--ink-2); line-height: 1.6;
+}
+
+footer.site { border-top: 1px solid var(--line); padding: 26px 0 40px; font-size: 13px; color: var(--ink-2); margin-top: 48px; }
+footer.site .wrap { width: min(1080px, calc(100% - 40px)); display: flex; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
+footer.site a { color: var(--ink-2); }
+
+@media (max-width: 620px) {
+  body { font-size: 16px; }
+  nav.site { display: none; }
+  .wrap { width: calc(100% - 28px); }
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="site-inner">
+    <a class="brand" href="index.html"><img class="mark" src="assets/icon.png" width="30" height="30" alt="PatientPRF app icon (ePRF)"> PatientPRF</a>
+    <nav class="site">
+      <a href="index.html">Home</a>
+      <a href="index.html#privacy">Data</a>
+      <a href="index.html#test">Test it</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="legal">
+    <div class="wrap">
+      <span class="eyebrow">PatientPRF</span>
+      <h1>Privacy policy</h1>
+      <p class="updated">Last updated: 8 December 2026</p>
+
+      <div class="lead">
+        <p>PatientPRF is an iPad application for clinicians to document prehospital, remote and clinic patient care as an electronic patient report form (ePCR). This policy explains how the application handles information. It is written to reflect how the app actually works rather than to make promises the software does not keep.</p>
+        <p>The guiding principle is <span class="principle">transit, not storage</span>. PatientPRF is a tool for creating a record and handing it on. It is not a long-term repository of patient data and has no central server or online account.</p>
+      </div>
+
+      <section>
+        <h2>Our approach to data</h2>
+        <ul>
+          <li><strong>Local-first and offline.</strong> A case is created and completed entirely on the clinician's own device. No network connection, server or account is required to document care.</li>
+          <li><strong>No backend.</strong> The app does not transmit case or clinician data to the developer or to any hosted service. There is no cloud sync.</li>
+          <li><strong>No tracking.</strong> The app contains no analytics, advertising, behavioural tracking or third-party telemetry SDKs, and does not build a profile of the clinician or patient.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>What information is involved</h2>
+        <p>Because PatientPRF documents clinical care, a completed case can contain sensitive health information, including:</p>
+        <ul>
+          <li>Patient identity and demographics, contact and next-of-kin details.</li>
+          <li>Presenting complaint, history, medications, allergies, observations, examination findings, procedures, point-of-care results and outcome.</li>
+          <li>Clinician profile details used to identify the author of a record (name, professional title, employer, registration and contact details).</li>
+        </ul>
+        <p>Enter only the information needed for the clinical record.</p>
+      </section>
+
+      <section>
+        <h2>Where data is stored, and for how long</h2>
+        <ul>
+          <li>Case and clinician records are stored only in the application's protected on-device storage.</li>
+          <li>Records are excluded from device backups, so a completed case is not copied into iCloud or a computer backup.</li>
+          <li>A closed case is kept on the device for 24 hours so it can be exported, with a reminder before removal, and is then deleted automatically.</li>
+          <li>Temporary files created for sharing (the generated PDF or FHIR bundle) are cleared after sharing and when a case is purged or deleted.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>How information leaves the device</h2>
+        <p>Data leaves the device only when the clinician explicitly exports and shares it. PatientPRF can generate a PDF patient report form, an outcome letter, and a standards-based FHIR record, which the clinician shares through the device share sheet (for example, to their work email or into their own clinical system).</p>
+        <p>Once a record has been shared, it is handled by the service, recipient or system the clinician sent it to, and is governed by that organisation's own policies, not by this application. The clinician is responsible for choosing an appropriate and secure destination.</p>
+      </section>
+
+      <section>
+        <h2>Confidentiality and consent</h2>
+        <p>For occupational and workplace health use, PatientPRF supports role-scoped communications: a disclosure is limited to the information a given recipient is entitled to receive (for example, a supervisor can be sent fitness and restriction information without the underlying diagnosis), and the worker's consent is recorded before a disclosure is generated. These controls support good confidentiality practice but do not replace the clinician's own obligations.</p>
+      </section>
+
+      <section>
+        <h2>Roles and responsibilities</h2>
+        <p>PatientPRF is a documentation tool. The clinician and their employing organisation remain the custodian of the records they create and are responsible for handling patient information lawfully. This includes obtaining any necessary consent, applying a lawful basis for collection and disclosure, securing the device, and meeting their own record-keeping, retention and privacy obligations.</p>
+      </section>
+
+      <section>
+        <h2>Security</h2>
+        <ul>
+          <li>Records are held in the application's protected storage and kept out of device backups.</li>
+          <li>The security of the information also depends on the device itself. Use a device passcode and device encryption, keep the operating system up to date, and do not leave the device unlocked and unattended.</li>
+          <li>No software can guarantee absolute security. Treat all case data as sensitive clinical documentation.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>This website</h2>
+        <p>This site is a static showcase for the app. It collects no information, sets no cookies, uses no analytics or tracking, and makes no external requests beyond loading its own images. Any screenshots shown use fictional test data, not real patient information.</p>
+      </section>
+
+      <section>
+        <h2>Legal context</h2>
+        <p>PatientPRF is designed to support clinicians operating under Australian privacy and health-records law, including the Australian Privacy Principles under the Privacy Act 1988 (Cth) and applicable state and territory health-records legislation. This policy is provided for transparency and is not legal advice. Organisations should confirm the app fits their own obligations before using it with identifiable patient data.</p>
+      </section>
+
+      <section>
+        <h2>Children and sensitive information</h2>
+        <p>A patient record may relate to a child and will often contain health information, which is a sensitive category. Such information should be collected and disclosed only where there is a lawful basis and appropriate consent, consistent with the clinician's obligations.</p>
+      </section>
+
+      <section>
+        <h2>Changes to this policy</h2>
+        <p>This policy may be updated as the app changes. Material changes will be reflected here with a revised date above.</p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>Questions about this policy or the app can be raised through the project repository at <a href="https://github.com/ScotsOnGit/PatientPRF" target="_blank" rel="noopener">github.com/ScotsOnGit/PatientPRF</a>, or by contacting the maintainer at <a href="mailto:monkey.999@hotmail.co.uk">monkey.999@hotmail.co.uk</a>.</p>
+      </section>
+
+      <div class="disclaimer-note">
+        PatientPRF records values and supports documentation. It is not a medical device and its clinical cues do not replace local protocols or clinical judgement.
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="disclaimer">
+      <strong>PatientPRF</strong> is a clinical documentation aid. It is not a diagnostic device
+      and does not provide a disposition or prescribing guidance. Patient data shown on this site is
+      fictional test data.
+    </div>
+    <div><a href="index.html">Back to site</a> &middot; &copy; 2026 PatientPRF</div>
+  </div>
+</footer>
+
+</body>
+</html>
