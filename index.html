@@ -6,7 +6,7 @@
 <title>PatientPRF: an ePCR that transports, it does not store</title>
 <meta name="description" content="PatientPRF is an iPad ePCR for prehospital, remote clinic and industrial paramedics. Full patient record, role scoped disclosures, NEWS2 scoring, allergy cross checking. Your data stays on the device and then it is gone.">
 <meta property="og:title" content="PatientPRF: an ePCR that transports, it does not store">
-<meta property="og:description" content="iPad ePCR for prehospital, remote clinic and industrial paramedics. Role scoped disclosures under state legislation. Closed cases purge after 24 hours.">
+<meta property="og:description" content="iPad ePCR for prehospital, remote clinic and industrial paramedics. Role scoped disclosures under state legislation. Closed cases purge 36 hours after the last activity.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://scotsongit.github.io/patientprf-site/assets/icon.png">
 <meta name="theme-color" content="#0E3B2C">
@@ -376,7 +376,15 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
       </article>
       <article class="card">
         <h3>Transit, not storage</h3>
-        <p>This is an information transport system. You document the case, export the PDF, and the record purges off the device. Closed cases are readable for 24 hours so you can confirm the export left, then they are gone. No cloud, no account, nothing left on the seat of a vehicle.</p>
+        <p>This is an information transport system. You document the case, export the PDF, and the record purges off the device. Closed cases stay readable for 36 hours after the last activity so you can confirm the export left, then they are gone. No cloud, no account, nothing left on the seat of a vehicle.</p>
+      </article>
+      <article class="card">
+        <h3>Return visits and phone advice</h3>
+        <p>A returning patient gets a linked follow-up sheet that carries their identity and history forward and captures only what a review needs, grouped under the patient so the episode holds together. A telephone consult records the concern and the advice given on a reduced, phone-appropriate sheet. Each exports its own clearly labelled PDF.</p>
+      </article>
+      <article class="card">
+        <h3>Injury notification, scoped for the advisers</h3>
+        <p>For a mine-site or workplace worker, a separate Injury / Illness Notification goes to the injury-management team: identity and role, the mechanism, body region and general nature of injury, the treatment type, restrictions and consent. The clinical notes, history, observations and medications stay in the patient record, and a medic cannot certify fitness for work.</p>
       </article>
       <article class="card">
         <h3>Calculators that are documentation aids</h3>
@@ -708,7 +716,7 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
           <div class="wstep-body">
             <div class="wstep-copy">
               <p>A completeness checklist by section, the Patient Report Form export, a structured FHIR export and the export history. Closing is blocked only by a missing disposition. The PRF is signed automatically from your clinician profile.</p>
-              <ul class="tips"><li>The PRF is a draft until the case is closed. Close it before you rely on the PDF.</li><li>Confirm the case reached your work platform before it is removed 24 hours after closing.</li><li>Closed cases stay readable for 24 hours, then they purge. There is no undo.</li></ul>
+              <ul class="tips"><li>The PRF is a draft until the case is closed. Close it before you rely on the PDF.</li><li>Confirm the case reached your work platform before it is removed 36 hours after the last activity.</li><li>Closed cases stay readable for 36 hours after the last activity, then they purge. There is no undo.</li></ul>
             </div>
             <div class="wstep-shot-wrap">
               <button class="wstep-shot" data-full="assets/shots/IMG_0117.jpg" aria-label="Enlarge: Review and close">
@@ -871,7 +879,7 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
         <h2>Where the patient data lives, and where it does not</h2>
         <ul>
           <li><span><b>On the iPad, and nowhere else.</b> No cloud service, no vendor database, no login to a server. The clinician profile and workplace contacts are stored locally on the device.</span></li>
-          <li><span><b>Exported, then purged.</b> Closed cases stay readable for 24 hours so you can confirm the PDF left the device, then they are removed automatically.</span></li>
+          <li><span><b>Exported, then purged.</b> Closed cases stay readable for 36 hours after the last activity so you can confirm the PDF left the device, then they are removed automatically.</span></li>
           <li><span><b>Disclosure is scoped by role, with consent first.</b> Each recipient role has a defined maximum information scope, and nothing is sent without recorded worker consent.</span></li>
           <li><span><b>Auditable.</b> Every disclosure is logged as an audit event, and a legislation referencing disclaimer prints on every communication.</span></li>
           <li><span><b>Export history you can check.</b> Each export is listed with a timestamp, so you can prove the case left before it purged.</span></li>

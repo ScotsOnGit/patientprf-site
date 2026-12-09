@@ -134,7 +134,7 @@ footer.site a { color: var(--ink-2); }
     <div class="wrap">
       <span class="eyebrow">PatientPRF</span>
       <h1>Privacy policy</h1>
-      <p class="updated">Last updated: 8 December 2026</p>
+      <p class="updated">Last updated: 9 December 2026</p>
 
       <div class="lead">
         <p>PatientPRF is an iPad application for clinicians to document prehospital, remote and clinic patient care as an electronic patient report form (ePCR). This policy explains how the application handles information. It is written to reflect how the app actually works rather than to make promises the software does not keep.</p>
@@ -155,6 +155,7 @@ footer.site a { color: var(--ink-2); }
         <p>Because PatientPRF documents clinical care, a completed case can contain sensitive health information, including:</p>
         <ul>
           <li>Patient identity and demographics, contact and next-of-kin details.</li>
+          <li>For a workplace worker, employment details used for an injury / illness notification (job role, workgroup, site, supervisor and contractor company).</li>
           <li>Presenting complaint, history, medications, allergies, observations, examination findings, procedures, point-of-care results and outcome.</li>
           <li>Clinician profile details used to identify the author of a record (name, professional title, employer, registration and contact details).</li>
         </ul>
@@ -166,20 +167,20 @@ footer.site a { color: var(--ink-2); }
         <ul>
           <li>Case and clinician records are stored only in the application's protected on-device storage.</li>
           <li>Records are excluded from device backups, so a completed case is not copied into iCloud or a computer backup.</li>
-          <li>A closed case is kept on the device for 24 hours so it can be exported, with a reminder before removal, and is then deleted automatically.</li>
-          <li>Temporary files created for sharing (the generated PDF or FHIR bundle) are cleared after sharing and when a case is purged or deleted.</li>
+          <li>A closed case is kept on the device for 36 hours after its last activity so it can be exported, with a reminder before removal, and is then deleted automatically. Amending or adding a linked follow-up visit resets this window so a continuing episode is not removed mid-care.</li>
+          <li>Temporary files created for an export (the generated PDF or FHIR bundle) are cleared after the email is composed and when a case is purged or deleted.</li>
         </ul>
       </section>
 
       <section>
         <h2>How information leaves the device</h2>
-        <p>Data leaves the device only when the clinician explicitly exports and shares it. PatientPRF can generate a PDF patient report form, an outcome letter, and a standards-based FHIR record, which the clinician shares through the device share sheet (for example, to their work email or into their own clinical system).</p>
-        <p>Once a record has been shared, it is handled by the service, recipient or system the clinician sent it to, and is governed by that organisation's own policies, not by this application. The clinician is responsible for choosing an appropriate and secure destination.</p>
+        <p>Data leaves the device only when the clinician explicitly exports it. PatientPRF can generate a PDF patient report form, an outcome letter, a workplace injury / illness notification, and a standards-based FHIR record. Export is by email only: the record is attached to a message the clinician reviews and sends from the device's mail account (for example, to their work email or into their own clinical system). There is no general share sheet, so a patient record cannot be routed into Files, other apps or the camera roll.</p>
+        <p>Once a record has been sent, it is handled by the service, recipient or system the clinician sent it to, and is governed by that organisation's own policies, not by this application. The clinician is responsible for choosing an appropriate and secure destination.</p>
       </section>
 
       <section>
         <h2>Confidentiality and consent</h2>
-        <p>For occupational and workplace health use, PatientPRF supports role-scoped communications: a disclosure is limited to the information a given recipient is entitled to receive (for example, a supervisor can be sent fitness and restriction information without the underlying diagnosis), and the worker's consent is recorded before a disclosure is generated. These controls support good confidentiality practice but do not replace the clinician's own obligations.</p>
+        <p>For occupational and workplace health use, PatientPRF supports role-scoped communications: a disclosure is limited to the information a given recipient is entitled to receive (for example, a supervisor can be sent fitness and restriction information without the underlying diagnosis), and the worker's consent is recorded before a disclosure is generated. The workplace injury / illness notification follows the same principle: it carries the mechanism, body region, general nature of injury, treatment type, restrictions and consent, while the clinical notes, history, observations and medications stay in the patient record. These controls support good confidentiality practice but do not replace the clinician's own obligations.</p>
       </section>
 
       <section>
