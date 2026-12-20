@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PatientPRF: an ePCR that transports, it does not store</title>
-<meta name="description" content="PatientPRF is an iPad ePCR for prehospital, remote clinic and industrial paramedics. Full patient record, role scoped disclosures, NEWS2 scoring, allergy cross checking. Your data stays on the device and then it is gone.">
+<meta name="description" content="PatientPRF is an iPad ePCR for prehospital, remote clinic and industrial paramedics. Full patient record, role scoped disclosures, NEWS2 scoring, allergy cross checking. On-device by default, with an optional secure portal for organisations and individual clinicians.">
 <meta property="og:title" content="PatientPRF: an ePCR that transports, it does not store">
 <meta property="og:description" content="iPad ePCR for prehospital, remote clinic and industrial paramedics. Role scoped disclosures under state legislation. Closed cases purge 36 hours after the last activity.">
 <meta property="og:type" content="website">
@@ -259,6 +259,25 @@ dialog.lb .lb-x {
 .btn-ghost:hover { background: #ece8df; }
 .note { margin-top: 22px; font-size: 13.5px; color: var(--ink-2); }
 
+/* portal login link in the nav */
+nav.site a.nav-login { color: var(--green); font-weight: 650; background: #e7f0ea; border: 1px solid #d4e3d9; }
+nav.site a.nav-login:hover { background: #dcebe1; color: var(--green-press); }
+
+/* portal / organisations band */
+.portal-band {
+  display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 40px; box-shadow: var(--shadow);
+}
+.portal-band h2 { font-size: clamp(1.45rem, 2.9vw, 2rem); font-weight: 700; }
+.portal-band > div > p { margin-top: 13px; color: var(--ink-2); max-width: 54ch; }
+.portal-band .btn-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+.portal-points { margin: 0; padding: 0; list-style: none; display: grid; gap: 13px; }
+.portal-points li { display: grid; grid-template-columns: 18px 1fr; gap: 12px; font-size: 15px; color: var(--ink-2); line-height: 1.5; }
+.portal-points li::before { content: "\2713"; color: var(--green); font-weight: 700; }
+.portal-points li b { color: var(--ink); font-weight: 620; }
+@media (max-width: 900px) { .portal-band { grid-template-columns: 1fr; gap: 24px; padding: 30px; } }
+
 footer.site { border-top: 1px solid var(--line); padding: 26px 0 40px; font-size: 13px; color: var(--ink-2); }
 footer.site .wrap { display: flex; gap: 16px; flex-wrap: wrap; align-items: baseline; }
 footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
@@ -309,7 +328,9 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
       <a href="#walkthrough">Using it</a>
       <a href="#screens">Screens</a>
       <a href="#privacy">Data</a>
+      <a href="#portal">Portal</a>
       <a href="#test">Test it</a>
+      <a class="nav-login" href="https://prfportal.fifoems.app" target="_blank" rel="noopener">Portal login</a>
     </nav>
   </div>
 </header>
@@ -327,13 +348,14 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
         from the device.</p>
         <div class="pills">
           <span class="pill">iPad first</span>
-          <span class="pill">All local, no cloud</span>
-          <span class="pill">No account</span>
+          <span class="pill">On-device by default</span>
+          <span class="pill">Optional secure portal</span>
           <span class="pill">NEWS2 built in</span>
           <span class="pill">Offline capability</span>
         </div>
         <div class="btn-row">
           <a class="btn btn-primary" href="https://testflight.apple.com/join/Rr8ZXR58" target="_blank" rel="noopener">Ask for a TestFlight invite</a>
+          <a class="btn btn-ghost" href="https://prfportal.fifoems.app" target="_blank" rel="noopener">Portal login</a>
           <a class="btn btn-ghost" href="#screens">See the screens</a>
         </div>
       </div>
@@ -349,7 +371,7 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
       <div class="stat"><b>14</b><span>sections, guided in order</span></div>
       <div class="stat"><b>24 h</b><span>then the case purges</span></div>
       <div class="stat"><b>~250</b><span>medicines, searchable offline</span></div>
-      <div class="stat"><b>0</b><span>data held in the cloud</span></div>
+      <div class="stat"><b>AU</b><span>hosted optional portal</span></div>
     </div>
   </div>
 
@@ -376,7 +398,7 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
       </article>
       <article class="card">
         <h3>Transit, not storage</h3>
-        <p>This is an information transport system. You document the case, export the PDF, and the record purges off the device. Closed cases stay readable for 36 hours after the last activity so you can confirm the export left, then they are gone. No cloud, no account, nothing left on the seat of a vehicle.</p>
+        <p>This is an information transport system. You document the case, export the PDF, and the record purges off the device. Closed cases stay readable for 36 hours after the last activity so you can confirm the export left, then they are gone from the iPad. Nothing is left on the seat of a vehicle. When an organisation wants records retained rather than purged, the optional portal below is the secure destination.</p>
       </article>
       <article class="card">
         <h3>Return visits and phone advice</h3>
@@ -878,13 +900,35 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
       <div class="trust">
         <h2>Where the patient data lives, and where it does not</h2>
         <ul>
-          <li><span><b>On the iPad, and nowhere else.</b> No cloud service, no vendor database, no login to a server. The clinician profile and workplace contacts are stored locally on the device.</span></li>
+          <li><span><b>On the iPad by default.</b> Without a portal account there is no cloud service and no server login. The clinician profile, workplace contacts and every case stay on the device.</span></li>
           <li><span><b>Exported, then purged.</b> Closed cases stay readable for 36 hours after the last activity so you can confirm the PDF left the device, then they are removed automatically.</span></li>
           <li><span><b>Disclosure is scoped by role, with consent first.</b> Each recipient role has a defined maximum information scope, and nothing is sent without recorded worker consent.</span></li>
           <li><span><b>Auditable.</b> Every disclosure is logged as an audit event, and a legislation referencing disclaimer prints on every communication.</span></li>
           <li><span><b>Export history you can check.</b> Each export is listed with a timestamp, so you can prove the case left before it purged.</span></li>
+          <li><span><b>Opt-in portal, kept separate.</b> If an organisation chooses the portal, its records are encrypted per organisation and hosted in Australia, isolated from every other organisation. It is opt-in, not the default.</span></li>
         </ul>
         <p style="margin-top:22px;font-size:15px;"><a href="privacy.html" style="color:#7fd6ab;font-weight:620;">Read the full privacy policy</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="portal">
+    <div class="wrap">
+      <div class="portal-band">
+        <div>
+          <h2>The portal, for organisations and individual clinicians</h2>
+          <p>On-device is the default. When a business or an individual clinician wants records kept beyond the device, the optional PatientPRF portal is the secure destination. Each organisation gets its own isolated area, with records encrypted per organisation and hosted in Australia, a privacy-preserving activity dashboard, and self-service management of medics and administrators.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://prfportal.fifoems.app" target="_blank" rel="noopener">Portal login</a>
+            <a class="btn btn-ghost" href="privacy.html">How data is handled</a>
+          </div>
+        </div>
+        <ul class="portal-points">
+          <li><span><b>Isolated per organisation.</b> One business can never see another's records or members.</span></li>
+          <li><span><b>Encrypted and Australian hosted.</b> Records are encrypted per organisation and kept onshore.</span></li>
+          <li><span><b>Business and individual accounts.</b> Organisations and solo clinicians can each hold an account.</span></li>
+          <li><span><b>Self-service members.</b> Administrators add or remove medics and admins themselves.</span></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -913,7 +957,7 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
       flags are to be verified against local protocol. Patient data shown in these screenshots is
       fictional test data.
     </div>
-    <div><a href="privacy.html" style="color:var(--ink-2);">Privacy policy</a> &middot; &copy; 2026 PatientPRF</div>
+    <div><a href="https://prfportal.fifoems.app" target="_blank" rel="noopener" style="color:var(--ink-2);">Portal login</a> &middot; <a href="privacy.html" style="color:var(--ink-2);">Privacy policy</a> &middot; &copy; 2026 PatientPRF</div>
   </div>
 </footer>
 

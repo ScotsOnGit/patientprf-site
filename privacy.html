@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PatientPRF: privacy policy</title>
-<meta name="description" content="How PatientPRF handles data: local-first, transit not storage, no backend, no tracking. The clinician and their organisation remain the custodian of patient records.">
+<meta name="description" content="How PatientPRF handles data: on-device by default, transit not storage, no tracking, with an optional secure portal for organisations. The clinician and their organisation remain the custodian of patient records.">
 <meta name="robots" content="index,follow">
 <meta property="og:title" content="PatientPRF: privacy policy">
-<meta property="og:description" content="Local-first, transit not storage, no backend, no tracking. The clinician and their organisation remain the custodian of patient records.">
+<meta property="og:description" content="On-device by default, transit not storage, no tracking, with an optional secure portal for organisations. The clinician and their organisation remain the custodian of patient records.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://scotsongit.github.io/patientprf-site/assets/icon.png">
 <meta name="theme-color" content="#0E3B2C">
@@ -124,6 +124,7 @@ footer.site a { color: var(--ink-2); }
     <nav class="site">
       <a href="index.html">Home</a>
       <a href="index.html#privacy">Data</a>
+      <a href="index.html#portal">Portal</a>
       <a href="index.html#test">Test it</a>
     </nav>
   </div>
@@ -134,18 +135,18 @@ footer.site a { color: var(--ink-2); }
     <div class="wrap">
       <span class="eyebrow">PatientPRF</span>
       <h1>Privacy policy</h1>
-      <p class="updated">Last updated: 9 December 2026</p>
+      <p class="updated">Last updated: 20 December 2026</p>
 
       <div class="lead">
         <p>PatientPRF is an iPad application for clinicians to document prehospital, remote and clinic patient care as an electronic patient report form (ePCR). This policy explains how the application handles information. It is written to reflect how the app actually works rather than to make promises the software does not keep.</p>
-        <p>The guiding principle is <span class="principle">transit, not storage</span>. PatientPRF is a tool for creating a record and handing it on. It is not a long-term repository of patient data and has no central server or online account.</p>
+        <p>The guiding principle is <span class="principle">transit, not storage</span>. PatientPRF is a tool for creating a record and handing it on. The app itself is not a long-term repository of patient data and needs no account to use. Organisations, and individual clinicians, who want records retained can opt in to a separate, secure portal, described below.</p>
       </div>
 
       <section>
         <h2>Our approach to data</h2>
         <ul>
           <li><strong>Local-first and offline.</strong> A case is created and completed entirely on the clinician's own device. No network connection, server or account is required to document care.</li>
-          <li><strong>No backend.</strong> The app does not transmit case or clinician data to the developer or to any hosted service. There is no cloud sync.</li>
+          <li><strong>On-device by default.</strong> Without a portal account, the app does not transmit case or clinician data to the developer or to any hosted service. The optional portal described below is the only component that stores data off the device, and only for organisations that opt in.</li>
           <li><strong>No tracking.</strong> The app contains no analytics, advertising, behavioural tracking or third-party telemetry SDKs, and does not build a profile of the clinician or patient.</li>
         </ul>
       </section>
@@ -176,6 +177,18 @@ footer.site a { color: var(--ink-2); }
         <h2>How information leaves the device</h2>
         <p>Data leaves the device only when the clinician explicitly exports it. PatientPRF can generate a PDF patient report form, an outcome letter, a workplace injury / illness notification, and a standards-based FHIR record. Export is by email only: the record is attached to a message the clinician reviews and sends from the device's mail account (for example, to their work email or into their own clinical system). There is no general share sheet, so a patient record cannot be routed into Files, other apps or the camera roll.</p>
         <p>Once a record has been sent, it is handled by the service, recipient or system the clinician sent it to, and is governed by that organisation's own policies, not by this application. The clinician is responsible for choosing an appropriate and secure destination.</p>
+      </section>
+
+      <section>
+        <h2>The optional portal and sync</h2>
+        <p>Organisations, and individual clinicians, can choose to use the PatientPRF portal at <a href="https://prfportal.fifoems.app" target="_blank" rel="noopener">prfportal.fifoems.app</a>. It is opt-in and separate from the on-device app. Where it is used:</p>
+        <ul>
+          <li>Each organisation has its own isolated area. One organisation cannot see another organisation's records or members.</li>
+          <li>Records are encrypted on a per-organisation basis and hosted in Australia.</li>
+          <li>An organisation administrator can see a privacy-preserving activity dashboard, and add or remove the medics and administrators in their organisation.</li>
+          <li>Accounts sign in with an email address and password, used to authenticate the account and operate the service, not for marketing.</li>
+          <li>The organisation remains the custodian of its data and controls its own members and retention.</li>
+        </ul>
       </section>
 
       <section>
