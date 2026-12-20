@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PatientPRF: an ePCR that transports, it does not store</title>
-<meta name="description" content="PatientPRF is an iPad ePCR for prehospital, remote clinic and industrial paramedics. Full patient record, role scoped disclosures, NEWS2 scoring, allergy cross checking. On-device by default, with an optional secure portal for organisations and individual clinicians.">
-<meta property="og:title" content="PatientPRF: an ePCR that transports, it does not store">
+<title>PatientPRF: an iPad ePCR, transit by default</title>
+<meta name="description" content="PatientPRF is an iPad ePCR for prehospital, remote clinic and industrial paramedics. Full patient record, role scoped disclosures, NEWS2 scoring, allergy cross checking. Transit by default, with an optional encrypted portal (early access) for organisations and individual clinicians.">
+<meta property="og:title" content="PatientPRF: an iPad ePCR, transit by default">
 <meta property="og:description" content="iPad ePCR for prehospital, remote clinic and industrial paramedics. Role scoped disclosures under state legislation. Closed cases purge 36 hours after the last activity.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://scotsongit.github.io/patientprf-site/assets/icon.png">
@@ -341,15 +341,16 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
     <div class="wrap hero-grid">
       <div>
         <span class="eyebrow">iPad ePCR &middot; TestFlight</span>
-        <h1>An ePCR that <em>transports</em> the record.<br class="br-desk"> It does not store it.</h1>
+        <h1>An ePCR that <em>transports</em> the record.<br class="br-desk"> Storage is your choice.</h1>
         <p class="lede">PatientPRF is built for prehospital, remote clinic and industrial
         paramedics. A complete patient record, a signed PDF out to your work email, and role
-        scoped disclosures that only reach people entitled to see them. Then the record is gone
-        from the device.</p>
+        scoped disclosures that only reach people entitled to see them. By default the record
+        purges from the iPad once it is out. When records need to be kept, an optional encrypted
+        portal is the destination, now in early access.</p>
         <div class="pills">
           <span class="pill">iPad first</span>
           <span class="pill">On-device by default</span>
-          <span class="pill">Optional secure portal</span>
+          <span class="pill">Optional encrypted portal</span>
           <span class="pill">NEWS2 built in</span>
           <span class="pill">Offline capability</span>
         </div>
@@ -371,7 +372,7 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
       <div class="stat"><b>14</b><span>sections, guided in order</span></div>
       <div class="stat"><b>24 h</b><span>then the case purges</span></div>
       <div class="stat"><b>~250</b><span>medicines, searchable offline</span></div>
-      <div class="stat"><b>AU</b><span>hosted optional portal</span></div>
+      <div class="stat"><b>AU</b><span>hosted, early-access portal</span></div>
     </div>
   </div>
 
@@ -397,8 +398,8 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
         <p>Observations are entered once. The score, the amber and red screening flags, the chart lanes and the exported PDF all read from a single source of truth, so the screen and the paperwork can never disagree.</p>
       </article>
       <article class="card">
-        <h3>Transit, not storage</h3>
-        <p>This is an information transport system. You document the case, export the PDF, and the record purges off the device. Closed cases stay readable for 36 hours after the last activity so you can confirm the export left, then they are gone from the iPad. Nothing is left on the seat of a vehicle. When an organisation wants records retained rather than purged, the optional portal below is the secure destination.</p>
+        <h3>Transit by default, storage by choice</h3>
+        <p>By default this is an information transport system. You document the case, export the PDF, and the record purges off the device. Closed cases stay readable for 36 hours after the last activity so you can confirm the export left, then they are gone from the iPad, with nothing left on the seat of a vehicle. When an organisation needs records retained instead, the optional encrypted portal below is the secure destination you opt in to.</p>
       </article>
       <article class="card">
         <h3>Return visits and phone advice</h3>
@@ -415,6 +416,14 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
       <article class="card">
         <h3>Point of care, including i-STAT</h3>
         <p>Urinalysis dipstick, refractometer and i-STAT results with reference range flagging, so an out of range value is marked at the moment it is entered rather than noticed later.</p>
+      </article>
+      <article class="card">
+        <h3>Body map for injuries</h3>
+        <p>Mark the site of injury on an anatomical body map. Tap a whole region, or a fine area such as an individual finger, toe, abdominal zone or the spine, and select several at once. What you mark carries into the record.</p>
+      </article>
+      <article class="card">
+        <h3>Notifiable disease prompts</h3>
+        <p>A built-in reference to the Western Australian notifiable infectious and related diseases, flagging which are urgent telephone notifications. It is a documentation aid and reminder only: the app never submits a notification and never pre-fills patient data into a WA Health form.</p>
       </article>
       </div>
     </div>
@@ -905,7 +914,7 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
           <li><span><b>Disclosure is scoped by role, with consent first.</b> Each recipient role has a defined maximum information scope, and nothing is sent without recorded worker consent.</span></li>
           <li><span><b>Auditable.</b> Every disclosure is logged as an audit event, and a legislation referencing disclaimer prints on every communication.</span></li>
           <li><span><b>Export history you can check.</b> Each export is listed with a timestamp, so you can prove the case left before it purged.</span></li>
-          <li><span><b>Opt-in portal, kept separate.</b> If an organisation chooses the portal, its records are encrypted per organisation and hosted in Australia, isolated from every other organisation. It is opt-in, not the default.</span></li>
+          <li><span><b>Opt-in portal, kept separate.</b> If an organisation opts in, and the portal is in early access, records are encrypted per organisation on the device before syncing, and hosted in Australia, isolated from every other organisation. It is opt-in, not the default.</span></li>
         </ul>
         <p style="margin-top:22px;font-size:15px;"><a href="privacy.html" style="color:#7fd6ab;font-weight:620;">Read the full privacy policy</a></p>
       </div>
@@ -916,18 +925,19 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
     <div class="wrap">
       <div class="portal-band">
         <div>
+          <span class="eyebrow">Early access</span>
           <h2>The portal, for organisations and individual clinicians</h2>
-          <p>On-device is the default. When a business or an individual clinician wants records kept beyond the device, the optional PatientPRF portal is the secure destination. Each organisation gets its own isolated area, with records encrypted per organisation and hosted in Australia, a privacy-preserving activity dashboard, and self-service management of medics and administrators.</p>
+          <p>On-device is the default. When a business or an individual clinician needs records kept beyond the device, the optional PatientPRF portal is the secure destination. Records are encrypted on the iPad, per organisation, before they sync, each organisation is isolated, and everything is hosted in Australia. The portal is in early access, available to selected organisations and individual clinicians on request.</p>
           <div class="btn-row">
             <a class="btn btn-primary" href="https://prfportal.fifoems.app" target="_blank" rel="noopener">Portal login</a>
             <a class="btn btn-ghost" href="privacy.html">How data is handled</a>
           </div>
         </div>
         <ul class="portal-points">
-          <li><span><b>Isolated per organisation.</b> One business can never see another's records or members.</span></li>
-          <li><span><b>Encrypted and Australian hosted.</b> Records are encrypted per organisation and kept onshore.</span></li>
-          <li><span><b>Business and individual accounts.</b> Organisations and solo clinicians can each hold an account.</span></li>
-          <li><span><b>Self-service members.</b> Administrators add or remove medics and admins themselves.</span></li>
+          <li><span><b>Encrypted before it leaves the iPad.</b> Records are encrypted per organisation on the device, then synced.</span></li>
+          <li><span><b>Isolated and Australian hosted.</b> One organisation can never see another's records or members, and data is kept onshore.</span></li>
+          <li><span><b>Returning patients across sites.</b> An organisation-wide look-up surfaces a worker's prior visits when they present again.</span></li>
+          <li><span><b>Business and individual accounts.</b> Organisations manage members and activity; individuals can hold an account and download their own records.</span></li>
         </ul>
       </div>
     </div>
