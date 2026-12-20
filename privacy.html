@@ -157,7 +157,8 @@ footer.site a { color: var(--ink-2); }
         <ul>
           <li>Patient identity and demographics, contact and next-of-kin details.</li>
           <li>For a workplace worker, employment details used for an injury / illness notification (job role, workgroup, site, supervisor and contractor company).</li>
-          <li>Presenting complaint, history, medications, allergies, observations, examination findings, procedures, point-of-care results and outcome.</li>
+          <li>Presenting complaint, history, medications, allergies, observations, examination findings (including injury sites marked on a body map), procedures, point-of-care results and outcome.</li>
+          <li>Clinical photographs attached to a case, such as a photo of an ECG printout or a wound, stored inside the record.</li>
           <li>Clinician profile details used to identify the author of a record (name, professional title, employer, registration and contact details).</li>
         </ul>
         <p>Enter only the information needed for the clinical record.</p>
@@ -169,6 +170,7 @@ footer.site a { color: var(--ink-2); }
           <li>Case and clinician records are stored only in the application's protected on-device storage.</li>
           <li>Records are excluded from device backups, so a completed case is not copied into iCloud or a computer backup.</li>
           <li>A closed case is kept on the device for 36 hours after its last activity so it can be exported, with a reminder before removal, and is then deleted automatically. Amending or adding a linked follow-up visit resets this window so a continuing episode is not removed mid-care.</li>
+          <li>Clinical photos are stored inside the case record itself rather than as separate image files, so they are kept, exported and purged together with the rest of the case.</li>
           <li>Temporary files created for an export (the generated PDF or FHIR bundle) are cleared after the email is composed and when a case is purged or deleted.</li>
         </ul>
       </section>
@@ -177,6 +179,12 @@ footer.site a { color: var(--ink-2); }
         <h2>How information leaves the device</h2>
         <p>Data leaves the device only when the clinician explicitly exports it. PatientPRF can generate a PDF patient report form, an outcome letter, a workplace injury / illness notification, and a standards-based FHIR record. Export is by email only: the record is attached to a message the clinician reviews and sends from the device's mail account (for example, to their work email or into their own clinical system). There is no general share sheet, so a patient record cannot be routed into Files, other apps or the camera roll.</p>
         <p>Once a record has been sent, it is handled by the service, recipient or system the clinician sent it to, and is governed by that organisation's own policies, not by this application. The clinician is responsible for choosing an appropriate and secure destination.</p>
+        <p>Some features prompt the clinician to act outside the app but send nothing themselves. The notifiable infectious-disease reference, for example, flags a condition that may be reportable to the public-health authority and whether it is urgent, but the app never submits a notification and never pre-fills patient data into a health-authority form. Making any report remains the clinician's own responsibility.</p>
+      </section>
+
+      <section>
+        <h2>Diagnostics and crash reports</h2>
+        <p>If the app crashes or hangs, iOS can hand it a technical diagnostic report, using Apple's MetricKit: call stacks, the termination reason, and the device model, operating system and app version. These reports contain no patient, clinical or case data, and are kept separately from the patient-record storage. They are never sent automatically. The clinician can choose to email a report to the app maintainer to help fix a fault, using the same review-and-send step as any other export. This is the only diagnostic information the app can send, and it is always the clinician's choice.</p>
       </section>
 
       <section>
