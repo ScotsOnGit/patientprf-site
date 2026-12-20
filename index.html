@@ -8,7 +8,7 @@
 <meta property="og:title" content="PatientPRF: an iPad ePCR, transit by default">
 <meta property="og:description" content="iPad ePCR for prehospital, remote clinic and industrial paramedics. Role scoped disclosures under state legislation. Closed cases purge 36 hours after the last activity.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://scotsongit.github.io/patientprf-site/assets/icon.png">
+<meta property="og:image" content="https://prf.fifoems.app/assets/icon.png">
 <meta name="theme-color" content="#0E3B2C">
 <link rel="icon" type="image/png" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
@@ -1002,30 +1002,6 @@ footer.site .disclaimer { flex: 1 1 320px; max-width: 62ch; }
   <div class="lb-cap" id="lbcap"></div>
 </dialog>
 
-<script>
-(function () {
-  var dlg = document.getElementById('lb');
-  var img = document.getElementById('lbimg');
-  var cap = document.getElementById('lbcap');
-
-  document.querySelectorAll('.shot-btn, .gshot, .wstep-shot').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var t = b.querySelector('img');
-      img.src = b.dataset.full;
-      img.alt = t ? t.alt : '';
-      cap.textContent = t ? t.alt : '';
-      if (typeof dlg.showModal === 'function') { dlg.showModal(); }
-    });
-  });
-
-  document.getElementById('lbx').addEventListener('click', function () { dlg.close(); });
-  dlg.addEventListener('click', function (e) {
-    var r = img.getBoundingClientRect();
-    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) {
-      dlg.close();
-    }
-  });
-})();
-</script>
+<script src="site.js"></script>
 </body>
 </html>
